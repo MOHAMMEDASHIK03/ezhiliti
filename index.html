@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Ezhil Teacher Training Institute — Premier teacher education in Tamil Nadu. NCTE approved, Government recognized, 15+ years of excellence."/>
+<title>ETTI — Ezhil Teacher Training Institute | Premium Teacher Education</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#1E40AF;--blue2:#2563EB;--blue3:#3B82F6;--blue-dark:#0F1F5C;
+  --teal:#0F766E;--teal2:#14B8A6;
+  --gold:#F59E0B;--gold2:#FCD34D;
+  --glass:rgba(255,255,255,0.08);
+  --glass-border:rgba(255,255,255,0.15);
+  --glass-hover:rgba(255,255,255,0.14);
+  --font-h:'Poppins',sans-serif;
+  --font-b:'Inter',sans-serif;
+  --r1:14px;--r2:20px;--r3:28px;--r4:40px;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:#060C24;color:#fff;overflow-x:hidden;min-height:100vh}
+
+/* ── ANIMATED BG ── */
+.bg-canvas{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.45;animation:orbFloat 12s ease-in-out infinite}
+.orb1{width:700px;height:700px;background:radial-gradient(circle,#1E40AF,transparent 70%);top:-200px;left:-200px;animation-delay:0s}
+.orb2{width:600px;height:600px;background:radial-gradient(circle,#0F766E,transparent 70%);top:30%;right:-150px;animation-delay:-4s}
+.orb3{width:500px;height:500px;background:radial-gradient(circle,#7C3AED,transparent 70%);bottom:-100px;left:30%;animation-delay:-8s}
+.orb4{width:400px;height:400px;background:radial-gradient(circle,#F59E0B,transparent 70%);top:60%;left:-100px;animation-delay:-6s;opacity:.2}
+@keyframes orbFloat{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(60px,-40px) scale(1.08)}66%{transform:translate(-40px,30px) scale(.95)}}
+.grid-overlay{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:60px 60px}
+
+/* ── UTIL ── */
+.container{max-width:1240px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
+.section{padding:100px 0;position:relative;z-index:2}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(59,130,246,.15);border:1px solid rgba(59,130,246,.3);color:#93C5FD;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:7px 18px;border-radius:100px;margin-bottom:20px}
+.tag .dot{width:6px;height:6px;border-radius:50%;background:#3B82F6;animation:pulse 2s infinite}
+.tag.gold-tag{background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.3);color:#FCD34D}
+.tag.gold-tag .dot{background:#F59E0B}
+.tag.teal-tag{background:rgba(20,184,166,.12);border-color:rgba(20,184,166,.3);color:#5EEAD4}
+.tag.teal-tag .dot{background:#14B8A6}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.4)}}
+.s-title{font-family:var(--font-h);font-size:clamp(26px,3.5vw,50px);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin-bottom:18px}
+.s-sub{font-size:17px;color:rgba(255,255,255,.6);line-height:1.75;max-width:620px}
+.center{text-align:center}.center .s-sub{margin:0 auto}
+.grad-text{background:linear-gradient(135deg,#60A5FA,#34D399,#A78BFA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.gold-text{background:linear-gradient(90deg,#F59E0B,#FCD34D);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* ── GLASS CARD ── */
+.gc{background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--glass-border);border-radius:var(--r2);transition:all .35s cubic-bezier(.4,0,.2,1)}
+.gc:hover{background:var(--glass-hover);border-color:rgba(255,255,255,.25);transform:translateY(-6px);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.gc-xl{border-radius:var(--r3)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 32px;border-radius:var(--r2);font-family:var(--font-h);font-size:15px;font-weight:700;cursor:pointer;border:none;transition:all .3s cubic-bezier(.4,0,.2,1);text-decoration:none;white-space:nowrap;position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,0);transition:background .2s}
+.btn:hover::after{background:rgba(255,255,255,.08)}
+.btn-glow{background:linear-gradient(135deg,#1E40AF,#0F766E);color:#fff;box-shadow:0 0 0 0 rgba(30,64,175,.5)}
+.btn-glow:hover{box-shadow:0 0 32px 8px rgba(30,64,175,.45),0 8px 32px rgba(0,0,0,.3);transform:translateY(-2px)}
+.btn-glass{background:var(--glass);border:1px solid var(--glass-border);color:#fff;backdrop-filter:blur(12px)}
+.btn-glass:hover{background:var(--glass-hover);transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,#F59E0B,#D97706);color:#fff;box-shadow:0 0 0 0 rgba(245,158,11,.4)}
+.btn-gold:hover{box-shadow:0 0 28px 6px rgba(245,158,11,.4);transform:translateY(-2px)}
+.btn-sm{padding:11px 22px;font-size:14px}
+
+/* ── REVEAL ── */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .75s ease,transform .75s ease}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:76px;display:flex;align-items:center;transition:all .4s ease}
+nav.scrolled{background:rgba(6,12,36,.85);backdrop-filter:blur(24px);border-bottom:1px solid var(--glass-border);box-shadow:0 4px 30px rgba(0,0,0,.4)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto;padding:0 28px;width:100%}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo-box{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;flex-shrink:0}
+.logo-box img{width:100%;height:100%;object-fit:contain;display:block}
+.logo-text .n{font-family:var(--font-h);font-size:19px;font-weight:800;color:#fff;letter-spacing:-.01em;text-transform:uppercase}
+.logo-text .s{font-size:11px;color:#fff;margin-top:1px;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.nav-links{display:flex;gap:2px;list-style:none}
+.nav-links a{font-size:14px;font-weight:500;color:rgba(255,255,255,.75);padding:8px 14px;border-radius:10px;transition:all .25s;text-decoration:none}
+.nav-links a:hover{color:#fff;background:var(--glass)}
+.nav-right{display:flex;gap:12px;align-items:center}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;border-radius:8px;background:var(--glass);border:1px solid var(--glass-border)}
+.hbg span{width:20px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+.mob-nav{display:none;position:fixed;top:76px;inset-x:0;background:rgba(6,12,36,.97);backdrop-filter:blur(24px);border-bottom:1px solid var(--glass-border);z-index:999;padding:20px 28px 28px}
+.mob-nav.open{display:block}
+.mob-nav a{display:block;padding:13px 0;font-size:15px;font-weight:500;color:rgba(255,255,255,.8);border-bottom:1px solid rgba(255,255,255,.06);text-decoration:none}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:76px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;width:100%}
+.hero-particles{position:absolute;inset:0;z-index:1}
+.particle{position:absolute;border-radius:50%;animation:particleFloat linear infinite;opacity:0}
+@keyframes particleFloat{0%{opacity:0;transform:translateY(0)}10%{opacity:.8}90%{opacity:.4}100%{opacity:0;transform:translateY(-100vh)}}
+.hero-content{position:relative;z-index:3;max-width:780px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.25);backdrop-filter:blur(12px);color:rgba(255,255,255,.9);font-size:13px;font-weight:500;padding:10px 22px;border-radius:100px;margin-bottom:36px;flex-wrap:wrap}
+.hero-badge .live{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 8px #4ADE80;animation:pulse 2s infinite;flex-shrink:0}
+.hero h1{font-family:var(--font-h);font-size:clamp(34px,5.5vw,76px);font-weight:900;line-height:1.05;letter-spacing:-.03em;margin-bottom:28px}
+.hero-p{font-size:17px;color:rgba(255,255,255,.65);line-height:1.8;margin-bottom:44px;max-width:560px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:72px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:0}
+.hstat{padding:0 36px 0 0;position:relative}
+.hstat:not(:last-child)::after{content:'';position:absolute;right:18px;top:50%;transform:translateY(-50%);width:1px;height:36px;background:rgba(255,255,255,.15)}
+.hstat .n{font-family:var(--font-h);font-size:32px;font-weight:900;background:linear-gradient(135deg,#60A5FA,#34D399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.hstat .l{font-size:13px;color:rgba(255,255,255,.5);margin-top:5px}
+.hero-img-col{position:relative;z-index:3}
+.hero-card-stack{position:relative;width:100%;height:480px}
+.hero-main-card{position:absolute;inset:0;border-radius:var(--r3);overflow:hidden;background:var(--glass);border:1px solid var(--glass-border);backdrop-filter:blur(20px)}
+.hero-main-card img{width:100%;height:100%;object-fit:cover;opacity:.7;mix-blend-mode:luminosity}
+.hero-main-card::after{content:'';position:absolute;inset:0;background:linear-gradient(160deg,rgba(30,64,175,.4),rgba(15,118,110,.3))}
+.float-card{position:absolute;background:rgba(6,12,36,.75);backdrop-filter:blur(20px);border:1px solid var(--glass-border);border-radius:var(--r2);padding:16px 20px;z-index:5}
+.fc1{bottom:32px;left:-32px;animation:floatY 4s ease-in-out infinite}
+.fc2{top:40px;right:-24px;animation:floatY 4s ease-in-out infinite;animation-delay:-2s}
+.fc3{top:50%;left:-20px;transform:translateY(-50%);animation:floatY2 5s ease-in-out infinite;animation-delay:-1s}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes floatY2{0%,100%{transform:translateY(-50%)}50%{transform:translateY(calc(-50% - 12px))}}
+.fc-num{font-family:var(--font-h);font-size:28px;font-weight:800;color:#fff}
+.fc-label{font-size:12px;color:rgba(255,255,255,.55);margin-top:2px}
+.fc-icon{font-size:22px;margin-bottom:6px}
+.hero-glow{position:absolute;top:-60px;right:-60px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(30,64,175,.35),transparent 70%);pointer-events:none;z-index:1}
+
+/* ── MARQUEE ── */
+.marquee-bar{background:linear-gradient(90deg,#1E40AF,#0F766E,#1E40AF);padding:16px 0;overflow:hidden;position:relative;z-index:2}
+.marquee-bar::before,.marquee-bar::after{content:'';position:absolute;top:0;bottom:0;width:80px;z-index:1}
+.marquee-bar::before{left:0;background:linear-gradient(90deg,#1E40AF,transparent)}
+.marquee-bar::after{right:0;background:linear-gradient(-90deg,#0F766E,transparent)}
+.mq-track{display:flex;gap:60px;animation:mq 30s linear infinite;width:max-content}
+.mq-track:hover{animation-play-state:paused}
+.mq-item{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.9);font-size:14px;font-weight:600;white-space:nowrap}
+.mq-sep{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.5);flex-shrink:0}
+@keyframes mq{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-img-wrap{position:relative}
+.about-img-frame{border-radius:var(--r3);overflow:hidden;border:1px solid var(--glass-border);box-shadow:0 40px 100px rgba(0,0,0,.5);position:relative}
+.about-img-frame img{width:100%;height:500px;object-fit:cover;display:block}
+.about-img-frame::after{content:'';position:absolute;inset:0;background:linear-gradient(160deg,rgba(30,64,175,.3),rgba(15,118,110,.2))}
+.about-year-badge{position:absolute;bottom:-20px;right:-20px;background:linear-gradient(135deg,#1E40AF,#0F766E);border-radius:var(--r2);padding:24px 28px;border:1px solid rgba(255,255,255,.15);box-shadow:0 20px 50px rgba(30,64,175,.4)}
+.ayb-num{font-family:var(--font-h);font-size:42px;font-weight:900;color:#fff;line-height:1}
+.ayb-label{font-size:13px;color:rgba(255,255,255,.7);margin-top:4px}
+.about-content{display:flex;flex-direction:column;gap:28px}
+.mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.mv-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:22px;backdrop-filter:blur(16px);position:relative;overflow:hidden}
+.mv-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#1E40AF,#14B8A6)}
+.mv-card h4{font-family:var(--font-h);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#93C5FD;margin-bottom:10px}
+.mv-card p{font-size:14px;color:rgba(255,255,255,.65);line-height:1.65}
+.rec-row{display:flex;flex-wrap:wrap;gap:10px}
+.rec-pill{display:flex;align-items:center;gap:6px;background:rgba(20,184,166,.1);border:1px solid rgba(20,184,166,.2);color:#5EEAD4;font-size:13px;font-weight:600;padding:7px 16px;border-radius:100px}
+.rec-pill svg{width:13px;height:13px;stroke:currentColor;fill:none}
+.quote-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:24px;backdrop-filter:blur(16px)}
+.quote-mark{font-size:48px;color:rgba(59,130,246,.4);font-family:Georgia,serif;line-height:.8;margin-bottom:8px}
+.quote-text{font-size:15px;color:rgba(255,255,255,.75);line-height:1.7;font-style:italic;margin-bottom:16px}
+.quote-author{display:flex;align-items:center;gap:12px}
+.qa-avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#1E40AF,#0F766E);display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-weight:700;font-size:14px;color:#fff;flex-shrink:0}
+.qa-name{font-weight:700;font-size:14px}
+.qa-role{font-size:12px;color:rgba(255,255,255,.5)}
+
+/* ── FEATURES ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.feat-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:30px 24px;backdrop-filter:blur(16px);transition:all .35s cubic-bezier(.4,0,.2,1);position:relative;overflow:hidden;cursor:default}
+.feat-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(30,64,175,.1),rgba(15,118,110,.05));opacity:0;transition:opacity .35s}
+.feat-card:hover{transform:translateY(-8px);border-color:rgba(59,130,246,.4);box-shadow:0 20px 60px rgba(30,64,175,.3)}
+.feat-card:hover::before{opacity:1}
+.feat-icon-wrap{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:26px;position:relative;overflow:hidden}
+.fi-blue{background:linear-gradient(135deg,rgba(30,64,175,.25),rgba(59,130,246,.15));border:1px solid rgba(59,130,246,.2)}
+.fi-teal{background:linear-gradient(135deg,rgba(15,118,110,.25),rgba(20,184,166,.15));border:1px solid rgba(20,184,166,.2)}
+.fi-gold{background:linear-gradient(135deg,rgba(245,158,11,.2),rgba(252,211,77,.1));border:1px solid rgba(245,158,11,.2)}
+.feat-card h3{font-family:var(--font-h);font-size:16px;font-weight:700;color:#fff;margin-bottom:8px}
+.feat-card p{font-size:14px;color:rgba(255,255,255,.55);line-height:1.6}
+
+/* ── COURSES ── */
+.courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.course-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r3);overflow:hidden;backdrop-filter:blur(20px);transition:all .4s cubic-bezier(.4,0,.2,1);position:relative}
+.course-card:hover{transform:translateY(-10px);box-shadow:0 40px 80px rgba(0,0,0,.5);border-color:rgba(255,255,255,.25)}
+.cc-header{padding:36px 32px 28px;position:relative;overflow:hidden}
+.cc-header::before{content:'';position:absolute;inset:0;opacity:.9}
+.cc1 .cc-header::before{background:linear-gradient(135deg,#1E3A8A,#1E40AF)}
+.cc2 .cc-header::before{background:linear-gradient(135deg,#064E3B,#0F766E)}
+.cc3 .cc-header::before{background:linear-gradient(135deg,#78350F,#B45309)}
+.cc-header-orb{position:absolute;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.05);top:-60px;right:-60px}
+.cc-tag{display:inline-block;background:rgba(255,255,255,.2);color:#fff;font-size:11px;font-weight:700;padding:5px 13px;border-radius:100px;margin-bottom:14px;position:relative;z-index:1;letter-spacing:.06em}
+.cc-header h3{font-family:var(--font-h);font-size:26px;font-weight:800;color:#fff;margin-bottom:6px;position:relative;z-index:1}
+.cc-header p{font-size:14px;color:rgba(255,255,255,.7);position:relative;z-index:1}
+.cc-body{padding:28px 32px}
+.cc-detail{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.cc-detail:last-of-type{border:none;margin-bottom:20px}
+.cc-detail .k{font-size:13px;color:rgba(255,255,255,.45);font-weight:500}
+.cc-detail .v{font-size:14px;font-weight:700;color:#fff}
+.fee-box{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r1);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.fee-box .fee-l{font-size:13px;color:rgba(255,255,255,.5)}
+.fee-box .fee-v{font-family:var(--font-h);font-size:28px;font-weight:900;background:linear-gradient(90deg,#F59E0B,#FCD34D);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* ── FEE CALC ── */
+.calc-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r3);padding:48px;backdrop-filter:blur(20px);margin-top:56px}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.calc-result{background:linear-gradient(135deg,rgba(30,64,175,.2),rgba(15,118,110,.2));border:1px solid rgba(59,130,246,.25);border-radius:var(--r2);padding:28px;text-align:center}
+.cr-label{font-size:14px;color:rgba(255,255,255,.55);margin-bottom:8px}
+.cr-amount{font-family:var(--font-h);font-size:52px;font-weight:900;background:linear-gradient(135deg,#60A5FA,#34D399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:4px}
+.cr-per{font-size:13px;color:rgba(255,255,255,.4)}
+.form-g{display:flex;flex-direction:column;gap:7px;margin-bottom:18px}
+.form-g label{font-size:13px;font-weight:600;color:rgba(255,255,255,.7)}
+.form-g select,.form-g input,.form-g textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r1);padding:13px 18px;font-size:14px;font-family:var(--font-b);color:#fff;outline:none;transition:all .25s;width:100%}
+.form-g select:focus,.form-g input:focus,.form-g textarea:focus{border-color:rgba(59,130,246,.5);background:rgba(255,255,255,.09);box-shadow:0 0 0 3px rgba(59,130,246,.12)}
+.form-g select option{background:#0D1B4B;color:#fff}
+.form-g textarea{resize:vertical;min-height:100px}
+
+/* ── ADMISSION TIMELINE ── */
+.timeline{display:flex;flex-direction:column;gap:0}
+.tl-step{display:flex;gap:24px;position:relative}
+.tl-step:not(:last-child)::after{content:'';position:absolute;left:26px;top:54px;bottom:0;width:2px;background:linear-gradient(180deg,rgba(59,130,246,.5),rgba(20,184,166,.5));z-index:0}
+.tl-icon{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1E40AF,#0F766E);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--font-h);font-size:16px;font-weight:800;color:#fff;position:relative;z-index:1;box-shadow:0 0 0 4px rgba(30,64,175,.2),0 8px 20px rgba(30,64,175,.35)}
+.tl-content{padding-bottom:40px}
+.tl-content h3{font-family:var(--font-h);font-size:17px;font-weight:700;color:#fff;margin-bottom:6px;margin-top:12px}
+.tl-content p{font-size:14px;color:rgba(255,255,255,.55);line-height:1.65}
+.tl-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.tl-tag{font-size:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.6);padding:4px 11px;border-radius:100px}
+
+/* ── SCHOLARSHIP ── */
+.sc-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:32px;backdrop-filter:blur(16px)}
+.sc-result{display:none;margin-top:20px;background:rgba(20,184,166,.08);border:1.5px solid rgba(20,184,166,.25);border-radius:var(--r2);padding:20px}
+.sc-result.show{display:block}
+.scr-title{font-weight:700;color:#5EEAD4;font-size:15px;margin-bottom:6px}
+.scr-text{font-size:14px;color:rgba(255,255,255,.65);line-height:1.65}
+
+/* ── FACILITIES ── */
+.fac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px}
+.fac-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:30px 20px;text-align:center;backdrop-filter:blur(14px);transition:all .3s cubic-bezier(.4,0,.2,1);cursor:default}
+.fac-card:hover{transform:translateY(-6px);border-color:rgba(59,130,246,.35);box-shadow:0 20px 50px rgba(30,64,175,.25)}
+.fac-emoji{font-size:38px;margin-bottom:14px;display:block}
+.fac-card h3{font-family:var(--font-h);font-size:15px;font-weight:700;color:#fff;margin-bottom:5px}
+.fac-card p{font-size:13px;color:rgba(255,255,255,.45);line-height:1.5}
+
+/* ── FACULTY ── */
+.fac-people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.fp-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);overflow:hidden;backdrop-filter:blur(16px);transition:all .35s cubic-bezier(.4,0,.2,1)}
+.fp-card:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(0,0,0,.4);border-color:rgba(255,255,255,.2)}
+.fp-header{height:200px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:#38BDF8}
+.fp-header img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.fp-initials{font-family:var(--font-h);font-size:52px;font-weight:900;color:rgba(255,255,255,.35)}
+.fp-info{padding:22px}
+.fp-info h3{font-family:var(--font-h);font-size:17px;font-weight:700;color:#fff;margin-bottom:4px}
+.fp-role{font-size:13px;color:#93C5FD;font-weight:600;margin-bottom:14px}
+.fp-tags{display:flex;flex-wrap:wrap;gap:7px}
+.fp-tag{font-size:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.6);padding:4px 11px;border-radius:100px}
+
+/* ── PLACEMENTS ── */
+.pl-main{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r3);padding:56px;backdrop-filter:blur(20px);display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative;overflow:hidden}
+.pl-main::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(30,64,175,.12),rgba(15,118,110,.08))}
+.pl-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pl-stat-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:var(--r2);padding:24px;text-align:center}
+.pl-stat-card .num{font-family:var(--font-h);font-size:38px;font-weight:900;background:linear-gradient(135deg,#60A5FA,#34D399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.pl-stat-card .lbl{font-size:13px;color:rgba(255,255,255,.5);margin-top:5px}
+.pl-feats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;position:relative;z-index:1}
+.pl-feat{display:flex;align-items:start;gap:12px}
+.pfi{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px}
+.pft h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:2px}
+.pft p{font-size:13px;color:rgba(255,255,255,.5)}
+.school-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;position:relative;z-index:1}
+.stag{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.75);font-size:13px;padding:7px 16px;border-radius:100px;font-weight:600}
+
+/* ── TESTIMONIALS ── */
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.test-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:32px;backdrop-filter:blur(16px);transition:all .35s cubic-bezier(.4,0,.2,1)}
+.test-card:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(0,0,0,.4);border-color:rgba(255,255,255,.2)}
+.stars{color:#F59E0B;font-size:17px;letter-spacing:3px;margin-bottom:16px}
+.test-text{font-size:15px;color:rgba(255,255,255,.7);line-height:1.75;font-style:italic;margin-bottom:24px}
+.test-author{display:flex;align-items:center;gap:14px}
+.ta-av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-weight:800;font-size:15px;color:#fff;flex-shrink:0;border:1px solid rgba(255,255,255,.15)}
+.ta-name{font-weight:700;font-size:15px;color:#fff}
+.ta-role{font-size:13px;color:rgba(255,255,255,.45)}
+
+/* ── GALLERY ── */
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:220px 220px;gap:16px}
+.gi{border-radius:var(--r2);overflow:hidden;position:relative;cursor:pointer;border:1px solid var(--glass-border)}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s}
+.gi:hover img{transform:scale(1.08);filter:brightness(1.1)}
+.gi::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(6,12,36,.7));z-index:1;opacity:0;transition:opacity .35s}
+.gi:hover::before{opacity:1}
+.gi .g-lbl{position:absolute;bottom:16px;left:16px;font-size:14px;font-weight:700;color:#fff;z-index:2;opacity:0;transform:translateY(8px);transition:all .35s}
+.gi:hover .g-lbl{opacity:1;transform:none}
+.gi1{grid-column:span 2;grid-row:span 2}
+.gi-tall{grid-row:span 2}
+
+/* ── NOTICE BOARD ── */
+.nb-wrap{display:grid;grid-template-columns:auto 1fr;gap:0;border-radius:var(--r2);overflow:hidden;border:1px solid var(--glass-border);backdrop-filter:blur(16px)}
+.nb-label{background:linear-gradient(180deg,#1E40AF,#0F766E);padding:20px 18px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--font-h);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;min-height:160px}
+.nb-scroll{background:var(--glass);max-height:260px;overflow-y:auto;padding:0}
+.nb-scroll::-webkit-scrollbar{width:4px}.nb-scroll::-webkit-scrollbar-track{background:transparent}.nb-scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:2px}
+.nb-item{display:flex;gap:14px;padding:16px 24px;border-bottom:1px solid rgba(255,255,255,.06);align-items:start}
+.nb-date{font-size:11px;font-weight:700;color:#93C5FD;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.2);padding:4px 10px;border-radius:8px;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.nb-new{font-size:11px;font-weight:700;padding:2px 9px;border-radius:100px;margin-bottom:5px;display:inline-block}
+.nb-new.new{background:rgba(245,158,11,.15);color:#FCD34D;border:1px solid rgba(245,158,11,.2)}
+.nb-new.imp{background:rgba(239,68,68,.12);color:#FCA5A5;border:1px solid rgba(239,68,68,.2)}
+.nb-text{font-size:14px;color:rgba(255,255,255,.7);line-height:1.55}
+
+/* ── FAQ ── */
+.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);overflow:hidden;backdrop-filter:blur(14px);transition:border-color .3s}
+.faq-item.open{border-color:rgba(59,130,246,.35);box-shadow:0 0 0 3px rgba(30,64,175,.1)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;cursor:pointer;gap:16px}
+.faq-q span{font-family:var(--font-h);font-size:16px;font-weight:600;color:#fff}
+.faq-ico{width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s}
+.faq-item.open .faq-ico{background:rgba(59,130,246,.25);transform:rotate(180deg)}
+.faq-ico svg{width:14px;height:14px;stroke:rgba(255,255,255,.6);fill:none}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease,padding .3s}
+.faq-item.open .faq-a{max-height:200px;padding:0 24px 22px}
+.faq-a p{font-size:15px;color:rgba(255,255,255,.6);line-height:1.75}
+
+/* ── CONTACT ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start}
+.contact-info-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r2);padding:32px;backdrop-filter:blur(16px);margin-bottom:24px}
+.ci-item{display:flex;align-items:start;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.ci-item:last-child{border:none;padding-bottom:0}
+.ci-ico{width:42px;height:42px;border-radius:11px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.ci-t h4{font-weight:700;font-size:14px;color:#fff;margin-bottom:3px}
+.ci-t p{font-size:14px;color:rgba(255,255,255,.55);line-height:1.55}
+.ci-t a{color:#93C5FD;text-decoration:none}
+.ci-t a:hover{color:#fff}
+.contact-form-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r3);padding:40px;backdrop-filter:blur(20px)}
+.contact-form-card h3{font-family:var(--font-h);font-size:24px;font-weight:800;color:#fff;margin-bottom:8px}
+.contact-form-card p{font-size:14px;color:rgba(255,255,255,.5);margin-bottom:28px}
+.form-row-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.map-frame{border-radius:var(--r2);overflow:hidden;border:1px solid var(--glass-border)}
+
+/* ── CHATBOT ── */
+.chat-fab{position:fixed;bottom:36px;left:28px;z-index:998;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#1E40AF,#0F766E);border:none;cursor:pointer;box-shadow:0 8px 30px rgba(30,64,175,.5);display:flex;align-items:center;justify-content:center;transition:all .3s}
+.chat-fab:hover{transform:scale(1.1);box-shadow:0 12px 40px rgba(30,64,175,.6)}
+.chat-fab svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chat-window{position:fixed;bottom:108px;left:28px;z-index:997;width:360px;background:rgba(6,12,36,.95);backdrop-filter:blur(24px);border:1px solid var(--glass-border);border-radius:var(--r3);box-shadow:0 40px 80px rgba(0,0,0,.6);display:none;flex-direction:column;overflow:hidden}
+.chat-window.open{display:flex}
+.chat-hdr{background:linear-gradient(135deg,#1E40AF,#0F766E);padding:18px 22px;display:flex;justify-content:space-between;align-items:start}
+.chat-hdr h4{color:#fff;font-family:var(--font-h);font-size:15px;font-weight:700;margin-bottom:2px}
+.chat-hdr p{color:rgba(255,255,255,.65);font-size:12px}
+.chat-x{background:none;border:none;color:rgba(255,255,255,.6);cursor:pointer;font-size:22px;line-height:1;padding:0;margin-top:-2px}
+.chat-msgs{height:290px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.chat-msgs::-webkit-scrollbar{width:3px}.chat-msgs::-webkit-scrollbar-thumb{background:rgba(255,255,255,.1)}
+.msg{max-width:88%;padding:11px 16px;border-radius:16px;font-size:14px;line-height:1.55}
+.msg.bot{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.85);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.user{background:linear-gradient(135deg,#1E40AF,#0F766E);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.chat-qr{display:flex;flex-wrap:wrap;gap:7px;padding:0 18px 14px}
+.qrb{font-size:12px;padding:6px 14px;border-radius:100px;border:1px solid rgba(59,130,246,.35);color:#93C5FD;background:none;cursor:pointer;font-family:var(--font-b);transition:all .2s}
+.qrb:hover{background:rgba(59,130,246,.15);color:#fff}
+.chat-inp-row{display:flex;gap:8px;padding:12px 18px 18px;border-top:1px solid rgba(255,255,255,.07)}
+.chat-inp-row input{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;padding:10px 15px;border-radius:10px;font-size:14px;outline:none;font-family:var(--font-b)}
+.chat-inp-row input::placeholder{color:rgba(255,255,255,.3)}
+.chat-inp-row input:focus{border-color:rgba(59,130,246,.4)}
+.chat-inp-row button{background:linear-gradient(135deg,#1E40AF,#0F766E);border:none;color:#fff;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:700;font-size:13px;font-family:var(--font-b)}
+
+/* ── FLOATING BTNS ── */
+.floats{position:fixed;bottom:36px;right:28px;z-index:999;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fl-btn{display:flex;align-items:center;gap:10px;padding:13px 20px;border-radius:100px;font-size:14px;font-weight:700;cursor:pointer;border:none;box-shadow:0 8px 30px rgba(0,0,0,.4);transition:all .3s;text-decoration:none;color:#fff;backdrop-filter:blur(12px)}
+.fl-btn:hover{transform:translateY(-3px) scale(1.04)}
+.fl-wa{background:linear-gradient(135deg,#128C7E,#25D366)}
+.fl-call{background:linear-gradient(135deg,#1E40AF,#2563EB)}
+.fl-apply{background:linear-gradient(135deg,#F59E0B,#D97706)}
+.fl-top{width:50px;height:50px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.8);cursor:pointer;font-size:18px;transition:all .3s;backdrop-filter:blur(12px)}
+.fl-top:hover{background:rgba(59,130,246,.3);border-color:rgba(59,130,246,.4);transform:translateY(-3px)}
+.fl-lbl{font-size:14px}
+
+/* ── FOOTER ── */
+footer{background:rgba(4,8,20,.95);border-top:1px solid var(--glass-border);padding:72px 0 0;position:relative;z-index:2}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.07)}
+.fb-name{font-family:var(--font-h);font-size:22px;font-weight:900;color:#fff;letter-spacing:-.01em;margin-bottom:3px}
+.fb-sub{font-size:12px;color:rgba(255,255,255,.35);margin-bottom:20px}
+.fb-desc{font-size:14px;color:rgba(255,255,255,.5);line-height:1.75;margin-bottom:24px}
+.social-row{display:flex;gap:10px}
+.soc-a{width:40px;height:40px;border-radius:11px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.55);font-size:15px;transition:all .3s;text-decoration:none}
+.soc-a:hover{background:rgba(30,64,175,.35);border-color:rgba(59,130,246,.4);color:#fff;transform:translateY(-2px)}
+.footer-col h4{font-family:var(--font-h);font-size:14px;font-weight:700;color:#fff;margin-bottom:20px;letter-spacing:.04em}
+.footer-links{display:flex;flex-direction:column;gap:11px}
+.footer-links a{font-size:14px;color:rgba(255,255,255,.5);transition:all .25s;text-decoration:none}
+.footer-links a:hover{color:#93C5FD;padding-left:5px}
+.nl-form{display:flex;gap:8px;margin-top:14px}
+.nl-form input{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#fff;padding:10px 14px;border-radius:10px;font-size:13px;outline:none;font-family:var(--font-b);min-width:0}
+.nl-form input::placeholder{color:rgba(255,255,255,.3)}
+.nl-form button{background:linear-gradient(135deg,#F59E0B,#D97706);border:none;color:#fff;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;font-size:13px;white-space:nowrap}
+.footer-bottom{padding:24px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.footer-bottom p{font-size:13px;color:rgba(255,255,255,.3)}
+.footer-bottom-links{display:flex;gap:20px}
+.footer-bottom-links a{font-size:13px;color:rgba(255,255,255,.3);text-decoration:none;transition:color .25s}
+.footer-bottom-links a:hover{color:rgba(255,255,255,.7)}
+.footer-credit{margin-top:6px}
+.footer-credit a{color:rgba(255,255,255,.4);text-decoration:none;font-weight:600;transition:color .25s}
+.footer-credit a:hover{color:#93C5FD}
+
+/* ── FORM SUCCESS ── */
+.form-success{display:none;background:rgba(20,184,166,.07);border:1.5px solid rgba(20,184,166,.25);border-radius:var(--r2);padding:20px;text-align:center;margin-top:16px}
+.form-success.show{display:block}
+.form-success .fsi{font-size:28px;margin-bottom:8px}
+.form-success h4{font-weight:700;color:#5EEAD4;margin-bottom:5px}
+.form-success p{font-size:14px;color:rgba(255,255,255,.55)}
+
+/* ═══════════════════════════════════
+   RESPONSIVE — TABLET (≤1024px)
+═══════════════════════════════════ */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px;text-align:center}
+  .hero-content{max-width:100%}
+  .hero-p{margin-left:auto;margin-right:auto}
+  .hero-btns{justify-content:center}
+  .hero-stats{justify-content:center}
+  .hero-img-col{display:none}
+  .about-grid{grid-template-columns:1fr;gap:32px}
+  .pl-main{grid-template-columns:1fr;gap:32px;padding:36px}
+  .contact-grid{grid-template-columns:1fr;gap:32px}
+  .calc-grid{grid-template-columns:1fr;gap:32px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:auto}
+  .gi1{grid-column:span 2;grid-row:span 1;height:220px}
+  .gi-tall{grid-column:span 1;grid-row:span 1;height:220px}
+  .gi{height:180px}
+}
+
+/* ═══════════════════════════════════
+   RESPONSIVE — MOBILE (≤768px)
+═══════════════════════════════════ */
+@media(max-width:768px){
+  /* Nav */
+  .nav-links,.nav-right{display:none}
+  .hbg{display:flex}
+
+  /* Sections */
+  .section{padding:60px 0}
+  .container{padding:0 18px}
+
+  /* Hero */
+  .hero{padding-top:80px;min-height:auto;padding-bottom:40px}
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-badge{font-size:12px;padding:8px 16px;text-align:left}
+  .hero h1{font-size:clamp(30px,8vw,46px);margin-bottom:20px;text-align:left}
+  .hero-p{font-size:16px;margin-bottom:32px;text-align:left}
+  .hero-btns{flex-direction:column;gap:12px;margin-bottom:40px}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .hero-stats{gap:16px;justify-content:flex-start;flex-wrap:wrap}
+  .hstat{padding:0 20px 0 0}
+  .hstat .n{font-size:24px}
+  .hstat .l{font-size:12px}
+  .hero-img-col{display:none}
+
+  /* About */
+  .about-grid{grid-template-columns:1fr;gap:24px}
+  .about-img-frame img{height:260px}
+  .about-year-badge{position:static;margin-top:16px;display:inline-block}
+  .mv-grid{grid-template-columns:1fr}
+
+  /* Courses */
+  .courses-grid{grid-template-columns:1fr}
+  .cc-header{padding:28px 24px 20px}
+  .cc-body{padding:20px 24px}
+  .calc-card{padding:28px 20px}
+  .calc-grid{grid-template-columns:1fr;gap:24px}
+  .cr-amount{font-size:40px}
+
+  /* Admission */
+  #admission .container > div[style]{display:flex;flex-direction:column;gap:32px}
+  #admission .container > div > div:first-child,
+  #admission .container > div > div:last-child{width:100%}
+
+  /* Placement */
+  .pl-main{grid-template-columns:1fr;gap:28px;padding:24px 20px}
+  .pl-feats{grid-template-columns:1fr;gap:12px}
+  .pl-stats{grid-template-columns:1fr 1fr;gap:12px}
+  .pl-stat-card .num{font-size:28px}
+
+  /* Features */
+  .features-grid{grid-template-columns:1fr 1fr}
+
+  /* Facilities */
+  .fac-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .fac-card{padding:22px 16px}
+
+  /* Faculty */
+  .fac-people-grid{grid-template-columns:1fr 1fr;gap:16px}
+  .fp-header{height:180px}
+  .fp-initials{font-size:36px}
+  .fp-info{padding:16px}
+  .fp-info h3{font-size:15px}
+
+  /* Testimonials */
+  .test-grid{grid-template-columns:1fr}
+
+  /* Gallery */
+  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}
+  .gi1{grid-column:span 2;grid-row:span 1;height:180px}
+  .gi-tall{grid-column:span 1;grid-row:span 1;height:160px}
+  .gi{height:160px}
+
+  /* Contact */
+  .contact-grid{grid-template-columns:1fr;gap:24px}
+  .contact-form-card{padding:24px 20px}
+  .form-row-2{grid-template-columns:1fr}
+
+  /* Notice board */
+  .nb-label{padding:14px 12px;font-size:11px;min-height:120px}
+  .nb-item{padding:12px 16px;gap:10px}
+
+  /* FAQ */
+  .faq-q span{font-size:14px}
+
+  /* Floats */
+  .floats{bottom:20px;right:14px;gap:10px}
+  .fl-lbl{display:none}
+  .fl-btn{width:50px;height:50px;padding:0;justify-content:center;border-radius:50%}
+  .fl-top{width:44px;height:44px}
+
+  /* Chat */
+  .chat-fab{left:14px;bottom:20px;width:52px;height:52px}
+  .chat-window{width:calc(100vw - 28px);left:14px;bottom:84px}
+
+  /* Footer */
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  footer{padding:48px 0 0}
+}
+
+/* ═══════════════════════════════════
+   RESPONSIVE — SMALL MOBILE (≤480px)
+═══════════════════════════════════ */
+@media(max-width:480px){
+  .hero h1{font-size:clamp(26px,7.5vw,38px)}
+  .features-grid{grid-template-columns:1fr}
+  .fac-people-grid{grid-template-columns:1fr}
+  .fac-grid{grid-template-columns:repeat(2,1fr)}
+  .pl-stats{grid-template-columns:1fr 1fr}
+  .pl-feats{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:1fr;grid-template-rows:auto}
+  .gi1,.gi-tall,.gi{grid-column:span 1;grid-row:span 1;height:200px}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:8px}
+  .footer-bottom-links{gap:12px;flex-wrap:wrap}
+  .s-title{font-size:clamp(22px,6vw,34px)}
+  .s-sub{font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<!-- ANIMATED BG -->
+<div class="bg-canvas">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="orb orb4"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- PARTICLES -->
+<div class="hero-particles" id="particles"></div>
+
+<!-- ════════ NAVBAR ════════ -->
+<nav id="nav">
+  <div class="nav-in">
+    <a href="#home" class="logo">
+      <div class="logo-box">
+        <img src="/logo.png" alt="ETTI Logo"/>
+      </div>
+      <div class="logo-text">
+        <div class="n">ETTI</div>
+        <div class="s">Ezhil Teacher Training Institution</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#admission">Admission</a></li>
+      <li><a href="#faculty">Faculty</a></li>
+      <li><a href="#placements">Placements</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#contact" class="btn btn-glow btn-sm">Apply Now →</a>
+    </div>
+    <div class="hbg" id="hbg" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mob-nav" id="mobNav">
+  <a href="#home" onclick="toggleNav()">Home</a>
+  <a href="#about" onclick="toggleNav()">About</a>
+  <a href="#courses" onclick="toggleNav()">Courses</a>
+  <a href="#admission" onclick="toggleNav()">Admission</a>
+  <a href="#faculty" onclick="toggleNav()">Faculty</a>
+  <a href="#placements" onclick="toggleNav()">Placements</a>
+  <a href="#gallery" onclick="toggleNav()">Gallery</a>
+  <a href="#contact" onclick="toggleNav()">Contact</a>
+  <a href="#contact" onclick="toggleNav()" style="color:#60A5FA;font-weight:700;margin-top:8px">→ Apply Now</a>
+</div>
+
+<!-- ════════ HERO ════════ -->
+<section class="hero section" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content rv">
+        <div class="hero-badge">
+          <span class="live"></span>
+          Government Recognized · NCTE Approved · Admissions Open 2026–27
+        </div>
+        <h1>Shape the Future<br/>Through <span class="grad-text">Quality Teacher</span><br/>Education</h1>
+        <p class="hero-p">Empowering future educators with modern teaching methodologies, practical training, experienced faculty, and comprehensive career guidance since 2008.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-glow">Apply Now →</a>
+          <a href="#courses" class="btn btn-glass">📋 View Courses</a>
+          <a href="tel:+919865882049" class="btn btn-glass">📞 Call Us</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><div class="n" data-count="15">0</div><div class="l">Years Experience</div></div>
+          <div class="hstat"><div class="n" data-count="5000">0</div><div class="l">Students Trained</div></div>
+          <div class="hstat"><div class="n">100%</div><div class="l">Placement Assist</div></div>
+          <div class="hstat"><div class="n">Govt.</div><div class="l">Recognized</div></div>
+        </div>
+      </div>
+      <div class="hero-img-col rv d2">
+        <div class="hero-glow"></div>
+        <div class="hero-card-stack">
+          <div class="hero-main-card">
+            <img src="/hero1.png" alt="ETTI Classroom"/>
+          </div>
+          <div class="float-card fc1">
+            <div class="fc-icon">🎓</div>
+            <div class="fc-num">5000+</div>
+            <div class="fc-label">Students Trained</div>
+          </div>
+          <div class="float-card fc2">
+            <div class="fc-icon">🏆</div>
+            <div class="fc-num">100%</div>
+            <div class="fc-label">Placement Rate</div>
+          </div>
+          <div class="float-card fc3">
+            <div class="fc-icon">⭐</div>
+            <div class="fc-num">15+</div>
+            <div class="fc-label">Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ MARQUEE ════════ -->
+<div class="marquee-bar">
+  <div class="mq-track">
+    <span class="mq-item"><span class="mq-sep"></span>Govt. of Tamil Nadu Recognized</span>
+    <span class="mq-item"><span class="mq-sep"></span>NCTE Approved Institution</span>
+    <span class="mq-item"><span class="mq-sep"></span>15+ Years of Excellence</span>
+    <span class="mq-item"><span class="mq-sep"></span>5000+ Trained Educators</span>
+    <span class="mq-item"><span class="mq-sep"></span>Admissions Open 2025–26</span>
+    <span class="mq-item"><span class="mq-sep"></span>100% Placement Assistance</span>
+    <span class="mq-item"><span class="mq-sep"></span>Merit Scholarships Available</span>
+    <span class="mq-item"><span class="mq-sep"></span>Smart Classrooms &amp; Digital Labs</span>
+    <span class="mq-item"><span class="mq-sep"></span>Salem District · Tamil Nadu</span>
+    <span class="mq-item"><span class="mq-sep"></span>Govt. of Tamil Nadu Recognized</span>
+    <span class="mq-item"><span class="mq-sep"></span>NCTE Approved Institution</span>
+    <span class="mq-item"><span class="mq-sep"></span>15+ Years of Excellence</span>
+    <span class="mq-item"><span class="mq-sep"></span>5000+ Trained Educators</span>
+    <span class="mq-item"><span class="mq-sep"></span>Admissions Open 2025–26</span>
+    <span class="mq-item"><span class="mq-sep"></span>100% Placement Assistance</span>
+    <span class="mq-item"><span class="mq-sep"></span>Merit Scholarships Available</span>
+    <span class="mq-item"><span class="mq-sep"></span>Smart Classrooms &amp; Digital Labs</span>
+    <span class="mq-item"><span class="mq-sep"></span>Salem District · Tamil Nadu</span>
+  </div>
+</div>
+
+<!-- ════════ NOTICE ════════ -->
+<div class="section" style="padding:40px 0">
+  <div class="container">
+    <div class="nb-wrap rv">
+      <div class="nb-label">📢 Notice Board</div>
+      <div class="nb-scroll">
+        <div class="nb-item"><span class="nb-date">Jul 2026</span><div><span class="nb-new new">New</span><div class="nb-text">Admissions 2026–27 open for D.El.Ed, B.Ed and Yoga Education.</div></div></div>
+        <div class="nb-item"><span class="nb-date">Jun 2025</span><div><span class="nb-new imp">Important</span><div class="nb-text">Document verification schedule: July 5–10, 2025 at the institute campus in Ayyamputhur, Singiripatti.</div></div></div>
+        <div class="nb-item"><span class="nb-date">Jun 2025</span><div><span class="nb-new new">New</span><div class="nb-text">Scholarship applications for SC/ST/OBC and merit-based fee concessions now open. Contact: 99439 10835.</div></div></div>
+        <div class="nb-item"><span class="nb-date">May 2025</span><div><div class="nb-text">Annual Day 2024–25: 142 students received certificates and awards.</div></div></div>
+        <div class="nb-item"><span class="nb-date">Apr 2025</span><div><div class="nb-text">Campus placement drive — 38 students placed in leading private schools.</div></div></div>
+        <div class="nb-item"><span class="nb-date">Mar 2025</span><div><div class="nb-text">New smart classrooms inaugurated with interactive whiteboards and digital learning systems.</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════ ABOUT ════════ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="rv">
+        <div class="about-img-wrap">
+          <div class="about-img-frame">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&q=80" alt="ETTI Institute"/>
+          </div>
+          <div class="about-year-badge">
+            <div class="ayb-num">2008</div>
+            <div class="ayb-label">Year Established</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-content rv d2">
+        <div class="tag"><span class="dot"></span>About ETTI</div>
+        <h2 class="s-title">Nurturing Tomorrow's <span class="grad-text">Educators</span></h2>
+        <p style="font-size:16px;color:rgba(255,255,255,.65);line-height:1.8">Ezhil Teacher Training Institute has been a beacon of quality teacher education in Tamil Nadu since 2008. Located in Ayyamputhur, Singiripatti, Kolathur, Mettur Taluk, Salem District, we blend traditional values with modern pedagogy to produce educators who truly transform students' lives.</p>
+        <div class="mv-grid">
+          <div class="mv-card"><h4>🎯 Mission</h4><p>Develop competent, compassionate and committed teachers who transform society through quality education.</p></div>
+          <div class="mv-card"><h4>🔭 Vision</h4><p>To be the premier teacher training institution in Tamil Nadu recognized for academic excellence.</p></div>
+        </div>
+        <div class="rec-row">
+          <span class="rec-pill"><svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>Govt. of Tamil Nadu</span>
+          <span class="rec-pill"><svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>NCTE Approved</span>
+          <span class="rec-pill"><svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>ISO Certified</span>
+          <span class="rec-pill"><svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>UGC Recognized</span>
+        </div>
+        <div class="quote-card">
+          <div class="quote-mark">"</div>
+          <p class="quote-text">Education is not the filling of a pail, but the lighting of a fire. At ETTI, we ignite that passion for teaching in every student who walks through our doors.</p>
+          <div class="quote-author">
+            <div class="qa-avatar">P</div>
+            <div><div class="qa-name">Mr. B.NAGARAJAN</div><div class="qa-role">Principal, ETTI</div></div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-glow" style="align-self:start">Explore Institute →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ WHY CHOOSE ════════ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag gold-tag"><span class="dot"></span>Why Choose ETTI</div>
+      <h2 class="s-title">Everything You Need to Become<br/>an <span class="gold-text">Excellent Educator</span></h2>
+      <p class="s-sub">A holistic environment that prepares you for real-world teaching challenges — with confidence, skill and heart.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card rv"><div class="feat-icon-wrap fi-blue">👨‍🏫</div><h3>Experienced Faculty</h3><p>Learn from seasoned educators with 15+ years of teaching and research experience.</p></div>
+      <div class="feat-card rv d1"><div class="feat-icon-wrap fi-teal">🖥️</div><h3>Smart Classrooms</h3><p>Interactive whiteboards, digital projectors and modern AV equipment for immersive learning.</p></div>
+      <div class="feat-card rv d2"><div class="feat-icon-wrap fi-gold">📚</div><h3>Modern Pedagogy</h3><p>Teaching methods aligned with NEP 2020 and international best practices.</p></div>
+      <div class="feat-card rv"><div class="feat-icon-wrap fi-blue">🏢</div><h3>Internship Support</h3><p>Structured school internship programs with mentorship from day one.</p></div>
+      <div class="feat-card rv d1"><div class="feat-icon-wrap fi-teal">💰</div><h3>Affordable Fees</h3><p>Competitive fee structure with EMI options and need-based financial assistance.</p></div>
+      <div class="feat-card rv d2"><div class="feat-icon-wrap fi-gold">🎓</div><h3>Scholarships</h3><p>Merit and need-based scholarships for SC/ST/OBC and first-generation learners.</p></div>
+      <div class="feat-card rv"><div class="feat-icon-wrap fi-blue">💼</div><h3>Placement Guidance</h3><p>Dedicated placement cell with school tie-ups and career counselling sessions.</p></div>
+      <div class="feat-card rv d1"><div class="feat-icon-wrap fi-teal">📖</div><h3>Rich Library</h3><p>10,000+ books, journals, e-resources and 24/7 digital library access.</p></div>
+      <div class="feat-card rv d2"><div class="feat-icon-wrap fi-gold">💻</div><h3>Digital Learning</h3><p>LMS platform, recorded lectures and mobile-friendly study materials anytime.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ COURSES ════════ -->
+<section class="section" id="courses">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag teal-tag"><span class="dot"></span>Our Courses</div>
+      <h2 class="s-title">Programs That Launch<br/><span class="grad-text">Teaching Careers</span></h2>
+      <p class="s-sub">Government-approved programs designed for the demands of modern education — practical, relevant and career-focused.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card cc1 rv">
+        <div class="cc-header"><div class="cc-header-orb"></div><span class="cc-tag">Most Popular</span><h3>D.El.Ed</h3><p>Diploma in Elementary Education</p></div>
+        <div class="cc-body">
+          <div class="cc-detail"><span class="k">Duration</span><span class="v">2 Years</span></div>
+          <div class="cc-detail"><span class="k">Eligibility</span><span class="v">10+2 / Any Stream</span></div>
+          <div class="cc-detail"><span class="k">Total Seats</span><span class="v">50 Seats</span></div>
+          <div class="fee-box"><span class="fee-l">Annual Tuition Fee</span><span class="fee-v">₹25,000</span></div>
+          <a href="#contact" class="btn btn-glow" style="width:100%;justify-content:center">Apply for Admission →</a>
+        </div>
+      </div>
+      <div class="course-card cc2 rv d1">
+        <div class="cc-header"><div class="cc-header-orb"></div><span class="cc-tag">2-Year Program</span><h3>B.Ed</h3><p>Bachelor of Education</p></div>
+        <div class="cc-body">
+          <div class="cc-detail"><span class="k">Duration</span><span class="v">2 Years</span></div>
+          <div class="cc-detail"><span class="k">Eligibility</span><span class="v">Graduation in Any Discipline</span></div>
+          <div class="cc-detail"><span class="k">Total Seats</span><span class="v">100 Seats</span></div>
+          <div class="fee-box"><span class="fee-l">Annual Tuition Fee</span><span class="fee-v">₹35,000</span></div>
+          <a href="#contact" class="btn btn-glass" style="width:100%;justify-content:center;border:1px solid rgba(255,255,255,.2)">Apply for Admission →</a>
+        </div>
+      </div>
+      <div class="course-card cc3 rv d2">
+        <div class="cc-header"><div class="cc-header-orb"></div><span class="cc-tag">Upcoming</span><h3>Yoga Education</h3><p>Diploma in Yoga Education</p></div>
+        <div class="cc-body">
+          <div class="cc-detail"><span class="k">Duration</span><span class="v">1 Year</span></div>
+          <div class="cc-detail"><span class="k">Eligibility</span><span class="v">10+2 / Graduation</span></div>
+          <div class="cc-detail"><span class="k">Total Seats</span><span class="v">30 Seats</span></div>
+          <div class="fee-box"><span class="fee-l">Annual Tuition Fee</span><span class="fee-v">₹18,000</span></div>
+          <a href="#contact" class="btn btn-gold" style="width:100%;justify-content:center">Enquire Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fee Calculator -->
+    <div class="calc-card rv">
+      <div style="text-align:center;margin-bottom:40px">
+        <div class="tag teal-tag" style="margin-bottom:14px"><span class="dot"></span>Fee Calculator</div>
+        <h3 class="s-title" style="font-size:clamp(22px,2.5vw,36px)">Estimate Your Course Investment</h3>
+      </div>
+      <div class="calc-grid">
+        <div>
+          <div class="form-g"><label>Select Course</label>
+            <select id="fcCourse" onchange="calcFee()">
+              <option value="25000">D.El.Ed – ₹25,000/year</option>
+              <option value="35000">B.Ed – ₹35,000/year</option>
+              <option value="18000">Yoga Education – ₹18,000/year</option>
+            </select>
+          </div>
+          <div class="form-g"><label>Hostel Required?</label>
+            <select id="fcHostel" onchange="calcFee()">
+              <option value="0">No, Day Scholar</option>
+              <option value="36000">Yes – ₹36,000/year (incl. meals)</option>
+            </select>
+          </div>
+          <div class="form-g"><label>Transport Required?</label>
+            <select id="fcTransport" onchange="calcFee()">
+              <option value="0">No, Own Transport</option>
+              <option value="12000">Yes – ₹12,000/year</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <div class="calc-result">
+            <div class="cr-label">Estimated Annual Cost</div>
+            <div class="cr-amount" id="fcResult">₹30,000</div>
+            <div class="cr-per">per year · EMI options available</div>
+            <a href="#contact" class="btn btn-glow" style="margin-top:24px;width:100%;justify-content:center">Apply Now →</a>
+          </div>
+          <p style="font-size:13px;color:rgba(255,255,255,.35);text-align:center;margin-top:14px">Miscellaneous fee of ₹5,000/year included. Scholarship discounts applied at admission.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ ADMISSION ════════ -->
+<section class="section" id="admission">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag"><span class="dot"></span>Admission 2025–26</div>
+      <h2 class="s-title">Simple 5-Step<br/><span class="grad-text">Admission Process</span></h2>
+      <p class="s-sub">From application to joining classes — we guide you every step of the way.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start" class="admission-layout">
+      <div class="timeline rv">
+        <div class="tl-step"><div class="tl-icon">1</div><div class="tl-content"><h3>Apply Online or In-Person</h3><p>Fill the application form or visit our campus in Singiripatti, Salem. Zero application fee.</p><div class="tl-tags"><span class="tl-tag">Application Form</span><span class="tl-tag">Photo ID</span></div></div></div>
+        <div class="tl-step"><div class="tl-icon">2</div><div class="tl-content"><h3>Document Verification</h3><p>Submit original certificates for verification by our admissions team.</p><div class="tl-tags"><span class="tl-tag">10th Marksheet</span><span class="tl-tag">12th/Degree</span><span class="tl-tag">Community Cert.</span></div></div></div>
+        <div class="tl-step"><div class="tl-icon">3</div><div class="tl-content"><h3>Counselling Session</h3><p>Meet counsellors for course selection, career guidance and scholarship eligibility.</p></div></div>
+        <div class="tl-step"><div class="tl-icon">4</div><div class="tl-content"><h3>Fee Payment & Confirmation</h3><p>Pay the first semester fee and receive your admission confirmation and student ID.</p><div class="tl-tags"><span class="tl-tag">Online Transfer</span><span class="tl-tag">DD/Cheque</span><span class="tl-tag">Cash</span></div></div></div>
+        <div class="tl-step"><div class="tl-icon" style="background:linear-gradient(135deg,#F59E0B,#D97706);box-shadow:0 0 0 4px rgba(245,158,11,.2),0 8px 20px rgba(245,158,11,.3)">🎓</div><div class="tl-content"><h3>Join Classes!</h3><p>Attend orientation, collect study materials and begin your educator journey.</p></div></div>
+      </div>
+
+      <div class="rv d2">
+        <!-- Scholarship Checker -->
+        <div class="sc-card" style="margin-bottom:24px">
+          <div class="tag teal-tag" style="margin-bottom:16px"><span class="dot"></span>Scholarship Checker</div>
+          <h3 style="font-family:var(--font-h);font-size:20px;font-weight:700;margin-bottom:6px">Check Your Eligibility</h3>
+          <p style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:24px">Instantly find out which scholarships and concessions you qualify for.</p>
+          <div class="form-g"><label>Community / Category</label>
+            <select id="scCom"><option value="">Select community</option><option value="sc">SC (Scheduled Caste)</option><option value="st">ST (Scheduled Tribe)</option><option value="obc">OBC / MBC</option><option value="gen">General / Others</option></select>
+          </div>
+          <div class="form-g"><label>Family Annual Income</label>
+            <select id="scInc"><option value="">Select income range</option><option value="low">Below ₹1 Lakh</option><option value="mid">₹1 – 2.5 Lakhs</option><option value="high">Above ₹2.5 Lakhs</option></select>
+          </div>
+          <div class="form-g" style="margin-bottom:22px"><label>Academic Percentage</label>
+            <select id="scMrk"><option value="">Select percentage</option><option value="hi">Above 80%</option><option value="mi">60% – 80%</option><option value="lo">Below 60%</option></select>
+          </div>
+          <button class="btn btn-glow" style="width:100%;justify-content:center" onclick="checkSc()">Check Eligibility →</button>
+          <div class="sc-result" id="scRes"><div class="scr-title" id="scT"></div><div class="scr-text" id="scTxt"></div></div>
+        </div>
+
+        <div style="background:linear-gradient(135deg,rgba(30,64,175,.25),rgba(15,118,110,.2));border:1px solid rgba(59,130,246,.2);border-radius:var(--r2);padding:28px;text-align:center;backdrop-filter:blur(16px)">
+          <div style="font-size:36px;margin-bottom:10px">📞</div>
+          <h4 style="font-family:var(--font-h);font-size:18px;font-weight:700;margin-bottom:8px">Need Admission Help?</h4>
+          <p style="font-size:14px;color:rgba(255,255,255,.6);margin-bottom:6px">Mon–Sat · 9AM–5PM</p>
+          <p style="font-size:13px;color:rgba(255,255,255,.5);margin-bottom:22px">📞 98658 82049 &nbsp;|&nbsp; 85086 12602 &nbsp;|&nbsp; 99439 10835</p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+            <a href="tel:+919865882049" class="btn btn-glow btn-sm">📞 Call Now</a>
+            <a href="https://wa.me/919865882049" class="btn btn-glass btn-sm">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FACILITIES ════════ -->
+<section class="section" id="facilities">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag gold-tag"><span class="dot"></span>Campus Facilities</div>
+      <h2 class="s-title">World-Class Infrastructure<br/>for <span class="gold-text">Modern Learning</span></h2>
+    </div>
+    <div class="fac-grid">
+      <div class="fac-card rv"><span class="fac-emoji">📚</span><h3>Digital Library</h3><p>10,000+ books & e-resources</p></div>
+      <div class="fac-card rv d1"><span class="fac-emoji">💻</span><h3>Computer Lab</h3><p>50+ systems with internet</p></div>
+      <div class="fac-card rv d2"><span class="fac-emoji">🧪</span><h3>Science Lab</h3><p>Fully equipped for experiments</p></div>
+      <div class="fac-card rv"><span class="fac-emoji">🎤</span><h3>Seminar Hall</h3><p>500-seat air-conditioned hall</p></div>
+      <div class="fac-card rv d1"><span class="fac-emoji">⚽</span><h3>Playground</h3><p>Multi-sport outdoor facilities</p></div>
+      <div class="fac-card rv d2"><span class="fac-emoji">🏠</span><h3>Hostel</h3><p>Safe separate boys & girls hostels</p></div>
+      <div class="fac-card rv"><span class="fac-emoji">🚌</span><h3>Transportation</h3><p>Bus routes covering 20+ areas</p></div>
+      <div class="fac-card rv d1"><span class="fac-emoji">📶</span><h3>WiFi Campus</h3><p>High-speed internet everywhere</p></div>
+      <div class="fac-card rv d2"><span class="fac-emoji">📷</span><h3>CCTV Security</h3><p>24/7 campus surveillance</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FACULTY ════════ -->
+<section class="section" id="faculty">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag"><span class="dot"></span>Our Faculty</div>
+      <h2 class="s-title">Learn from the <span class="grad-text">Best in the Field</span></h2>
+      <p class="s-sub">Our faculty combines academic excellence with practical classroom experience to deliver world-class teacher training.</p>
+    </div>
+    <div class="fac-people-grid">
+      <div class="fp-card rv">
+        <div class="fp-header"><img src="/p1.png" alt="B.Nagarajan"/></div>
+        <div class="fp-info"><h3>Mr. B.NAGARAJAN</h3><div class="fp-role">Principal, Science</div><div class="fp-tags"><span class="fp-tag"> MSc., M.Ed, M.phil., Ph.D</span></div></div>
+      </div>
+      <div class="fp-card rv d1">
+        <div class="fp-header"><img src="/T1.png" alt="Mrs. P. Selvarani"/></div>
+        <div class="fp-info"><h3>Mrs. P. DHANALAKSHMI</h3><div class="fp-role">Lecturer In Tamil</div><div class="fp-tags"><span class="fp-tag">M.A, M.Ed,</span></div></div>
+      </div>
+      <div class="fp-card rv d2">
+        <div class="fp-header"><img src="/E1.png" alt="Mr. A. Rajendran"/></div>
+        <div class="fp-info"><h3>Mr. S. MALAISAMY </h3><div class="fp-role">Lecturer In English</div><div class="fp-tags"><span class="fp-tag">M.A, M.Ed</span></div></div>
+      </div>
+      <div class="fp-card rv d3">
+        <div class="fp-header"><img src="/M1.png" alt="Mr. M. Rajesh Kumar"/></div>
+        <div class="fp-info"><h3>Mr. M. RAJESH KUMAR</h3><div class="fp-role">Lecturer In Mathematics</div><div class="fp-tags"><span class="fp-tag"> MSc ,M.Ed</span></div></div>
+      </div>
+      <div class="fp-card rv d4">
+        <div class="fp-header"><img src="/S1.png" alt="Mrs. A. Bhuvaneshwari"/></div>
+        <div class="fp-info"><h3>Mrs. A. BHUVANESHWARI</h3><div class="fp-role">Lecturer In Social Science</div><div class="fp-tags"><span class="fp-tag">M.A, M.Ed, M.Phil</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ PLACEMENTS ════════ -->
+<section class="section" id="placements">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag gold-tag"><span class="dot"></span>Placements</div>
+      <h2 class="s-title">Career-Ready from <span class="gold-text">Day One</span></h2>
+    </div>
+    <div class="pl-main rv">
+      <div style="position:relative;z-index:1">
+        <h3 style="font-family:var(--font-h);font-size:clamp(20px,2.5vw,34px);font-weight:800;margin-bottom:16px;line-height:1.2">95% of Our Graduates Placed Within 6 Months</h3>
+        <p style="font-size:16px;color:rgba(255,255,255,.65);line-height:1.75;margin-bottom:32px">Our dedicated placement cell works year-round to connect students with the right schools and institutions across Tamil Nadu and beyond.</p>
+        <div class="pl-feats">
+          <div class="pl-feat"><div class="pfi">🎯</div><div class="pft"><h4>Career Guidance</h4><p>Personal counselling</p></div></div>
+          <div class="pl-feat"><div class="pfi">🎤</div><div class="pft"><h4>Interview Training</h4><p>Mock interviews</p></div></div>
+          <div class="pl-feat"><div class="pfi">📄</div><div class="pft"><h4>Resume Building</h4><p>Professional CV workshops</p></div></div>
+          <div class="pl-feat"><div class="pfi">🗣️</div><div class="pft"><h4>Communication Skills</h4><p>English & presentation</p></div></div>
+        </div>
+        <div class="school-tags">
+          <span class="stag">Govt. Schools</span><span class="stag">CBSE</span><span class="stag">ICSE</span>
+          <span class="stag">Private Schools</span><span class="stag">IB Schools</span><span class="stag">Online Education</span>
+        </div>
+      </div>
+      <div class="pl-stats" style="position:relative;z-index:1">
+        <div class="pl-stat-card"><div class="num">95%</div><div class="lbl">Placement Rate</div></div>
+        <div class="pl-stat-card"><div class="num">200+</div><div class="lbl">School Partners</div></div>
+        <div class="pl-stat-card"><div class="num">₹18K+</div><div class="lbl">Avg. Starting Salary</div></div>
+        <div class="pl-stat-card"><div class="num">5000+</div><div class="lbl">Graduates Placed</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ TESTIMONIALS ════════ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag teal-tag"><span class="dot"></span>Student Voices</div>
+      <h2 class="s-title">What Our <span class="grad-text">Graduates Say</span></h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card rv">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"ETTI gave me not just a degree but a complete transformation as an educator. The practical training and faculty support made me confident in the classroom from my very first day."</p>
+        <div class="test-author"><div class="ta-av" style="background:linear-gradient(135deg,#1E40AF,#2563EB)">PK</div><div><div class="ta-name">Priya Karthik</div><div class="ta-role">Primary Teacher, Chennai · B.Ed 2023</div></div></div>
+      </div>
+      <div class="test-card rv d1">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"The scholarship made higher education possible for my family. The placement team helped me land a job at a prestigious CBSE school within 3 months of completing my D.El.Ed."</p>
+        <div class="test-author"><div class="ta-av" style="background:linear-gradient(135deg,#0F766E,#14B8A6)">MR</div><div><div class="ta-name">Mohammed Rafi</div><div class="ta-role">Elementary Teacher, Salem · D.El.Ed 2022</div></div></div>
+      </div>
+      <div class="test-card rv d2">
+        <div class="stars">★★★★★</div>
+        <p class="test-text">"Smart classrooms, a wonderful library and truly caring teachers — ETTI has it all. My two years here prepared me for every challenge I now face as a high school science teacher."</p>
+        <div class="test-author"><div class="ta-av" style="background:linear-gradient(135deg,#92400E,#D97706)">SL</div><div><div class="ta-name">Suresh Lakshmi</div><div class="ta-role">Science Teacher, Mettur · B.Ed 2024</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ GALLERY ════════ -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag"><span class="dot"></span>Gallery</div>
+      <h2 class="s-title">Life at <span class="grad-text">ETTI</span></h2>
+      <p class="s-sub">A glimpse of campus life, classrooms, events and celebrations.</p>
+    </div>
+    <div class="gal-grid rv">
+      <div class="gi gi1"><img src="/smaetcls.jpg" alt="Classroom" loading="lazy"/><span class="g-lbl">Smart Classrooms</span></div>
+      <div class="gi"><img src="/student life.jpeg" alt="Students" loading="lazy"/><span class="g-lbl">Student Life</span></div>
+      <div class="gi gi-tall"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=400&q=75" alt="Campus" loading="lazy"/><span class="g-lbl">Campus</span></div>
+      <div class="gi"><img src="/library.jpeg" alt="Library" loading="lazy"/><span class="g-lbl">Library</span></div>
+      <div class="gi"><img src="/science lab.jpeg" alt="Lab" loading="lazy"/><span class="g-lbl">Science Lab</span></div>
+      <div class="gi"><img src="https://images.unsplash.com/photo-1571645163064-77faa9676a46?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZXZlbnRzJTIwY29sbGVnZXxlbnwwfHwwfHx8MA%3D%3D" alt="Events" loading="lazy"/><span class="g-lbl">Annual Day</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FAQ ════════ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag gold-tag"><span class="dot"></span>FAQ</div>
+      <h2 class="s-title">Frequently Asked <span class="gold-text">Questions</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open rv"><div class="faq-q" onclick="faqToggle(this)"><span>What is the eligibility for D.El.Ed admission?</span><div class="faq-ico"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div></div><div class="faq-a"><p>Candidates who have passed 10+2 from any recognized board with 50% marks are eligible. SC/ST candidates get 5% relaxation. Age should be 17–35 years at admission.</p></div></div>
+      <div class="faq-item rv d1"><div class="faq-q" onclick="faqToggle(this)"><span>Is ETTI recognized by the government?</span><div class="faq-ico"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div></div><div class="faq-a"><p>Yes. ETTI is recognized by the Government of Tamil Nadu, approved by NCTE and affiliated with leading Tamil Nadu universities. Degrees are valid for government school appointments.</p></div></div>
+      <div class="faq-item rv d2"><div class="faq-q" onclick="faqToggle(this)"><span>Are scholarships available?</span><div class="faq-ico"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div></div><div class="faq-a"><p>Yes! Government scholarships for SC/ST/OBC, merit-based fee concessions for 80%+ students, and need-based financial assistance are all available. Call 99439 10835 for details.</p></div></div>
+      <div class="faq-item rv"><div class="faq-q" onclick="faqToggle(this)"><span>Where is ETTI located?</span><div class="faq-ico"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div></div><div class="faq-a"><p>ETTI is located at Ayyamputhur, Singiripatti, Kolathur, Mettur Taluk, Salem District – 636303. Easily accessible by road with bus transport available.</p></div></div>
+      <div class="faq-item rv d1"><div class="faq-q" onclick="faqToggle(this)"><span>What are the placement opportunities after graduation?</span><div class="faq-ico"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div></div><div class="faq-a"><p>Graduates teach in government schools (after TNTET), private CBSE/ICSE schools, international schools, coaching centres and online platforms. Our placement cell has tie-ups with 200+ schools.</p></div></div>
+      <div class="faq-item rv d2"><div class="faq-q" onclick="faqToggle(this)"><span>How do I apply for admission?</span><div class="faq-ico"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div></div><div class="faq-a"><p>Fill the enquiry form below, call +91 98658 82049 or email ezktti@gmail.com. You can also visit our campus at Singiripatti, Salem. Admissions are first-come, first-served!</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ CONTACT ════════ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="center rv" style="margin-bottom:60px">
+      <div class="tag teal-tag"><span class="dot"></span>Contact Us</div>
+      <h2 class="s-title">Ready to Begin Your<br/><span class="grad-text">Teaching Journey?</span></h2>
+      <p class="s-sub">Our admission team is ready to answer every question and guide you through the process personally.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-card rv">
+          <h4 style="font-family:var(--font-h);font-size:18px;font-weight:700;margin-bottom:20px">Get In Touch</h4>
+          <div class="ci-item">
+            <div class="ci-ico">📍</div>
+            <div class="ci-t">
+              <h4>Address</h4>
+              <p>EZHIL Teacher Training Institute<br/>Ayyamputhur, Singiripatti, Kolathur<br/>Mettur Tk, Salem Dt – 636303<br/>Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-ico">📞</div>
+            <div class="ci-t">
+              <h4>Contact Numbers</h4>
+              <p><a href="tel:+919865882049">+91 98658 82049</a></p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-ico">📋</div>
+            <div class="ci-t">
+              <h4>Admission Enquiry</h4>
+              <p>
+                <a href="tel:+918508612602">+91 85086 12602</a><br/>
+                <a href="tel:+919943910835">+91 99439 10835</a>
+              </p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-ico">💬</div>
+            <div class="ci-t">
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/919865882049">+91 98658 82049</a></p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-ico">📧</div>
+            <div class="ci-t">
+              <h4>Email</h4>
+              <p><a href="mailto:ezktti@gmail.com">ezktti@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-ico">🕐</div>
+            <div class="ci-t">
+              <h4>Working Hours</h4>
+              <p>Monday – Saturday, 9:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <!-- Google Maps embed for Salem area -->
+        <div class="map-frame rv d1">
+          <iframe src="https://maps.google.com/maps?q=Singiripatti,+Kolathur,+Mettur+Taluk,+Salem,+Tamil+Nadu+636303&output=embed" width="100%" height="240" style="border:0;display:block" allowfullscreen loading="lazy" title="ETTI Location – Salem"></iframe>
+        </div>
+      </div>
+      <div class="contact-form-card rv d2">
+        <h3>📝 Admission Enquiry</h3>
+        <p>Fill in your details — our team will call you within 24 hours.</p>
+        <div class="form-row-2">
+          <div class="form-g"><label>Full Name *</label><input type="text" placeholder="Your full name"/></div>
+          <div class="form-g"><label>Mobile Number *</label><input type="tel" placeholder="+91 00000 00000"/></div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-g"><label>Email Address</label><input type="email" placeholder="you@email.com"/></div>
+          <div class="form-g"><label>City / Town</label><input type="text" placeholder="Your city"/></div>
+        </div>
+        <div class="form-g"><label>Course Interested In *</label>
+          <select><option value="">Select a course</option><option>D.El.Ed – Diploma in Elementary Education</option><option>B.Ed – Bachelor of Education</option><option>Diploma in Yoga Education</option></select>
+        </div>
+        <div class="form-g"><label>Highest Qualification</label>
+          <select><option value="">Select qualification</option><option>10+2 / HSC</option><option>Bachelor's Degree</option><option>Master's Degree</option></select>
+        </div>
+        <div class="form-g" style="margin-bottom:24px"><label>Message / Questions</label><textarea placeholder="Any questions about courses, fees, scholarships..."></textarea></div>
+        <button class="btn btn-glow" style="width:100%;justify-content:center;font-size:16px;padding:17px" onclick="submitForm()">Submit Enquiry →</button>
+        <p style="font-size:12px;color:rgba(255,255,255,.3);text-align:center;margin-top:14px">🔒 Your information is secure and will not be shared.</p>
+        <div class="form-success" id="fSuccess">
+          <div class="fsi">✅</div>
+          <h4>Enquiry Submitted!</h4>
+          <p>Our team will call you within 24 hours. Thank you for choosing ETTI!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FOOTER ════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="fb-name">ETTI</div>
+        <div class="fb-sub">Ezhil Teacher Training Institute</div>
+        <p class="fb-desc">Shaping the future through quality teacher education since 2008. Government recognized, NCTE approved, committed to excellence in Salem District, Tamil Nadu.</p>
+        <div class="social-row">
+          <a href="#" class="soc-a" aria-label="Facebook">f</a>
+          <a href="#" class="soc-a" aria-label="Instagram">◉</a>
+          <a href="#" class="soc-a" aria-label="YouTube">▶</a>
+          <a href="https://wa.me/919865882049" class="soc-a" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#home">Home</a><a href="#about">About ETTI</a><a href="#courses">Our Courses</a>
+          <a href="#admission">Admission</a><a href="#faculty">Faculty</a><a href="#placements">Placements</a>
+          <a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Courses</h4>
+        <div class="footer-links">
+          <a href="#courses">D.El.Ed</a><a href="#courses">B.Ed</a><a href="#courses">Yoga Education</a>
+          <a href="#admission">Fee Structure</a><a href="#admission">Scholarships</a><a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:14px;color:rgba(255,255,255,.45);margin-bottom:4px">Get admission updates and news.</p>
+        <div class="nl-form"><input type="email" placeholder="Your email"/><button>→</button></div>
+        <div style="margin-top:24px">
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+919865882049">📞 98658 82049</a>
+            <a href="tel:+918508612602">📞 85086 12602</a>
+            <a href="tel:+919943910835">📞 99439 10835</a>
+            <a href="mailto:ezktti@gmail.com">📧 ezktti@gmail.com</a>
+            <a href="#contact">📍 Singiripatti, Salem – 636303</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>
+        <p>© 2026 Ezhil Teacher Training Institute · Singiripatti, Salem – 636303</p>
+        <p class="footer-credit">Designed and Developed by <a href="https://Galvatronixtechnologies.in" target="_blank" rel="noopener noreferrer">Galvatronix Technologies</a></p>
+      </div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════ FLOATING BTNS ════════ -->
+<div class="floats">
+  <a href="https://wa.me/919865882049" class="fl-btn fl-wa" aria-label="WhatsApp">💬 <span class="fl-lbl">WhatsApp</span></a>
+  <a href="tel:+919865882049" class="fl-btn fl-call" aria-label="Call">📞 <span class="fl-lbl">Call Now</span></a>
+  <a href="#contact" class="fl-btn fl-apply" aria-label="Apply">✏️ <span class="fl-lbl">Apply Now</span></a>
+  <button class="fl-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+</div>
+
+<!-- ════════ CHATBOT ════════ -->
+<button class="chat-fab" onclick="toggleChat()" aria-label="Open chat">
+  <svg viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" stroke-linejoin="round"/></svg>
+</button>
+<div class="chat-window" id="chatWin">
+  <div class="chat-hdr">
+    <div><h4>ETTI Admission Assistant</h4><p>Replies instantly · Online now</p></div>
+    <button class="chat-x" onclick="toggleChat()">×</button>
+  </div>
+  <div class="chat-msgs" id="chatMsgs">
+    <div class="msg bot">👋 Hello! I'm the ETTI Admission Assistant. How can I help you today?</div>
+    <div class="msg bot">Ask me about courses, fees, eligibility, scholarships or the admission process!</div>
+  </div>
+  <div class="chat-qr">
+    <button class="qrb" onclick="sendQ('Tell me about D.El.Ed')">D.El.Ed</button>
+    <button class="qrb" onclick="sendQ('What are the fees?')">Fees</button>
+    <button class="qrb" onclick="sendQ('Scholarship details')">Scholarships</button>
+    <button class="qrb" onclick="sendQ('How to apply?')">How to Apply</button>
+  </div>
+  <div class="chat-inp-row">
+    <input type="text" id="chatIn" placeholder="Type your question..." onkeypress="if(event.key==='Enter')sendChat()"/>
+    <button onclick="sendChat()">→</button>
+  </div>
+</div>
+
+<script>
+// ── Particles ──
+(function(){
+  const c=document.getElementById('particles');
+  for(let i=0;i<25;i++){
+    const p=document.createElement('div');
+    p.className='particle';
+    const sz=Math.random()*4+2;
+    p.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;bottom:${Math.random()*-20}%;background:rgba(${Math.random()>.5?'59,130,246':'20,184,166'},${Math.random()*.6+.3});animation-duration:${Math.random()*12+8}s;animation-delay:${Math.random()*8}s;border-radius:50%`;
+    c.appendChild(p);
+  }
+})();
+
+// ── Navbar ──
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',window.scrollY>60);
+},{passive:true});
+
+// ── Mobile nav ──
+function toggleNav(){document.getElementById('mobNav').classList.toggle('open')}
+document.addEventListener('click',e=>{
+  if(!e.target.closest('#mobNav')&&!e.target.closest('#hbg'))
+    document.getElementById('mobNav').classList.remove('open');
+});
+
+// ── Scroll reveal ──
+const rvObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvObs.unobserve(e.target)}});
+},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.rv').forEach(el=>rvObs.observe(el));
+
+// ── Counters ──
+function animCount(el){
+  const t=parseInt(el.dataset.count);
+  let c=0;const step=Math.ceil(t/70);
+  const id=setInterval(()=>{c=Math.min(c+step,t);el.textContent=c.toLocaleString()+'+';if(c>=t)clearInterval(id)},22);
+}
+const cObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){animCount(e.target);cObs.unobserve(e.target)}});
+},{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cObs.observe(el));
+
+// ── Fee Calc ──
+function calcFee(){
+  const c=parseInt(document.getElementById('fcCourse').value)||25000;
+  const h=parseInt(document.getElementById('fcHostel').value)||0;
+  const t=parseInt(document.getElementById('fcTransport').value)||0;
+  document.getElementById('fcResult').textContent='₹'+(c+h+t+5000).toLocaleString();
+}
+calcFee();
+
+// ── Scholarship ──
+function checkSc(){
+  const c=document.getElementById('scCom').value,
+        i=document.getElementById('scInc').value,
+        m=document.getElementById('scMrk').value;
+  if(!c||!i||!m){alert('Please select all fields.');return;}
+  let t='',tx='';
+  if((c==='sc'||c==='st')&&i==='low'){
+    t='🎉 Full Scholarship Eligible!';
+    tx='As an SC/ST student with income below ₹1 lakh, you qualify for full government scholarship covering tuition + ₹500/month stipend. Visit our office with community and income certificates.'
+  } else if((c==='sc'||c==='st'||c==='obc')&&i!=='high'){
+    t='✅ Partial Scholarship Available!';
+    tx='You qualify for up to 75% fee concession under the government scholarship scheme. Merit marks may increase your benefit further.'
+  } else if(m==='hi'){
+    t='⭐ Merit Scholarship Available!';
+    tx='Students scoring above 80% qualify for ₹5,000 fee waiver per year regardless of category. Bring your marksheets to our admission office.'
+  } else {
+    t='👍 Financial Assistance Available';
+    tx='Based on your profile, visit our office or call 85086 12602 for personal scholarship counselling. EMI payment plans and need-based assistance are also available.'
+  }
+  const r=document.getElementById('scRes');
+  document.getElementById('scT').textContent=t;
+  document.getElementById('scTxt').textContent=tx;
+  r.classList.add('show');
+}
+
+// ── FAQ ──
+function faqToggle(el){
+  const it=el.parentElement;
+  const was=it.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!was)it.classList.add('open');
+}
+
+// ── Form ──
+function submitForm(){document.getElementById('fSuccess').classList.add('show');}
+
+// ── Chatbot ──
+const answers={
+  'del.ed':"D.El.Ed (Diploma in Elementary Education) is a 2-year NCTE-approved program. Eligibility: 10+2 in any stream with 50% marks. Annual fee: ₹25,000. 50 seats available. Qualifies you to teach Classes 1–8 in government and private schools.",
+  'fee':"Our fees: D.El.Ed ₹25,000/yr | B.Ed ₹35,000/yr | Yoga Education ₹18,000/yr. Hostel ₹36,000/yr. Transport ₹12,000/yr. EMI options and scholarships available. No hidden charges!",
+  'scholarship':"We offer: ✅ Government scholarships for SC/ST/OBC ✅ Merit-based concessions for 80%+ students ✅ Need-based financial assistance. Call 99439 10835 or visit our office with documents.",
+  'apply':"Admission is simple: 1) Fill this enquiry form or call 98658 82049 2) Document verification 3) Counselling 4) Pay fees 5) Join classes! You can also email ezktti@gmail.com.",
+  'bed':"B.Ed (Bachelor of Education) is a 2-year program for graduates. Any bachelor's degree with 50% marks. Annual fee ₹35,000. 100 seats. Recognized by NCTE — valid for teaching Classes 6–12.",
+  'hostel':"Separate hostels for boys and girls: ✅ Furnished rooms ✅ Nutritious meals ✅ WiFi ✅ 24-hour security ✅ Study rooms. Hostel fee: ₹36,000/year including meals.",
+  'placement':"95% placement rate within 6 months! Our graduates teach in Govt. Schools, CBSE, ICSE, international schools. Average starting salary ₹18,000/month. 200+ school tie-ups.",
+  'contact':"📞 98658 82049 (Main) | 📞 85086 12602 (Admissions) | 📞 99439 10835 | 📧 ezktti@gmail.com | 📍 Ayyamputhur, Singiripatti, Kolathur, Mettur Tk, Salem – 636303 | 🕐 Mon–Sat 9AM–5PM"
+};
+function getReply(m){
+  const t=m.toLowerCase();
+  if(t.includes('del.ed')||t.includes('elementary')||t.includes('diploma'))return answers['del.ed'];
+  if(t.includes('fee')||t.includes('cost')||t.includes('tuition')||t.includes('fees'))return answers['fee'];
+  if(t.includes('scholar')||t.includes('concession'))return answers['scholarship'];
+  if(t.includes('apply')||t.includes('admission')||t.includes('how'))return answers['apply'];
+  if(t.includes('b.ed')||t.includes('bed')||t.includes('bachelor'))return answers['bed'];
+  if(t.includes('hostel')||t.includes('accommodation'))return answers['hostel'];
+  if(t.includes('placement')||t.includes('job')||t.includes('career'))return answers['placement'];
+  if(t.includes('contact')||t.includes('phone')||t.includes('address')||t.includes('location'))return answers['contact'];
+  return "Great question! Our admission team will be happy to help. Call us at +91 98658 82049 or email ezktti@gmail.com (Mon–Sat, 9AM–5PM). We'll get back to you within 24 hours! 😊";
+}
+function addMsg(txt,role){
+  const d=document.getElementById('chatMsgs');
+  const m=document.createElement('div');
+  m.className=`msg ${role}`;
+  m.textContent=txt;
+  d.appendChild(m);
+  d.scrollTop=d.scrollHeight;
+}
+function sendChat(){
+  const i=document.getElementById('chatIn');
+  const v=i.value.trim();
+  if(!v)return;
+  addMsg(v,'user');
+  i.value='';
+  setTimeout(()=>addMsg(getReply(v),'bot'),500);
+}
+function sendQ(t){addMsg(t,'user');setTimeout(()=>addMsg(getReply(t),'bot'),500)}
+function toggleChat(){document.getElementById('chatWin').classList.toggle('open')}
+
+// ── Admission layout responsive fix ──
+function fixAdmissionLayout(){
+  const layout=document.querySelector('.admission-layout');
+  if(!layout)return;
+  if(window.innerWidth<=768){
+    layout.style.gridTemplateColumns='1fr';
+    layout.style.gap='32px';
+  } else {
+    layout.style.gridTemplateColumns='1fr 1fr';
+    layout.style.gap='56px';
+  }
+}
+fixAdmissionLayout();
+window.addEventListener('resize',fixAdmissionLayout,{passive:true});
+</script>
+</body>
+</html>
